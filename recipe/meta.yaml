@@ -1,5 +1,5 @@
 {% set name = "naif_eop_high_prec" %}
-{% set version = "2026.12.5" %}
+{% set version = "2026.12.6" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/naif_eop_high_prec-{{ version }}.tar.gz
-  sha256: 58b186935eb88e9e9c431723a2feda94038b128c0eca058486bf7363b6e51442
+  sha256: c2d0a2766d64094dd2c3b62b3e600f7cb4432657efca68581385198c9c28e43a
 
 
 build:
